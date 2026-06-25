@@ -1,0 +1,28 @@
+@relation future_price_predictions
+
+@attribute product {Rice,Eggplant,Tilapia,Tomato}
+@attribute month numeric
+@attribute year numeric
+@attribute prevailing_price numeric
+
+@data
+Rice,8,2025,?
+Rice,9,2025,?
+Rice,10,2025,?
+Rice,11,2025,?
+Rice,12,2025,?
+Eggplant,8,2025,?
+Eggplant,9,2025,?
+Eggplant,10,2025,?
+Eggplant,11,2025,?
+Eggplant,12,2025,?
+Tilapia,8,2025,?
+Tilapia,9,2025,?
+Tilapia,10,2025,?
+Tilapia,11,2025,?
+Tilapia,12,2025,?
+Tomato,8,2025,?
+Tomato,9,2025,?
+Tomato,10,2025,?
+Tomato,11,2025,?
+Tomato,12,2025,?
